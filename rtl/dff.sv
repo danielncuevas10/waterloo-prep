@@ -12,6 +12,6 @@ always_ff @(posedge clk) begin
     else begin
         q <= d;
     end
-end
+end // end
 
 endmodule

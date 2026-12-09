@@ -12,5 +12,5 @@ module counter8 (
         else if (en) begin
             count <= count + 8'b1;
         end
-    end
-endmodule
+    end // No else needed
+endmodule 

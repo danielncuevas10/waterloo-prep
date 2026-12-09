@@ -13,7 +13,7 @@ module reg8 (
         else if (en) begin
             q <= d;
         end
-    end // No else at the end needed in an always_ff, so the flip-flops hold their current value
+    end // No else at the end needed in an always_ff, so the flip-flops hold their current val
 
 
 endmodule

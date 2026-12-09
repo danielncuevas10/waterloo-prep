@@ -34,7 +34,7 @@ logic [7:0] count;
         rst = 1'b0;
         en  = 1'b0;
 
-        //Row 1
+        //Row 01
         rst = 1'b1;
         en  = 1'b1;
         step();

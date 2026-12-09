@@ -32,7 +32,7 @@ logic clk = 0;
         rst = 1'b0;
         d = 1'b0;
 
-        // Row 1
+        // Row 01
         rst = 1'b1;
         d = 1'b0;
         step();
