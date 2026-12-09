@@ -13,7 +13,6 @@ module first;
 		$display("a is %b", a);
 		$display("b is %b", b);
 		$display("y is %b", y);
-		$finish;
 	end
 
 endmodule
